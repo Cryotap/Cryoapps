@@ -1,0 +1,14 @@
+{
+  "name": "Rusty",
+  "short_name": "Rusty",
+  "start_url": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/assets/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
